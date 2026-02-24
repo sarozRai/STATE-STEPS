@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+  .round-steps {
+    @apply p-3 border-2 border-blue-700 rounded-full h-15 w-15 flex justify-center items-center text-2xl font-semibold;
+  }
+}
